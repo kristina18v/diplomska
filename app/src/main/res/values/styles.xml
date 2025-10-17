@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Style for category buttons (chips/buttons below search bar) -->
+    <style name="CategoryButton">
+        <!-- Width set to 0dp to allow weight-based distribution -->
+        <item name="android:layout_width">0dp</item>
+        <!-- Height adjusts to content -->
+        <item name="android:layout_height">wrap_content</item>
+        <!-- Use equal weight in a horizontal layout -->
+        <item name="android:layout_columnWeight">1</item>
+        <!-- Background with rounded corners or custom drawable -->
+        <item name="android:background">@drawable/bg_button_category</item>
+        <!-- White text color -->
+        <item name="android:textColor">@android:color/white</item>
+        <!-- Bold text -->
+        <item name="android:textStyle">bold</item>
+        <!-- Padding inside the button -->
+        <item name="android:padding">12dp</item>
+        <!-- Font size -->
+        <item name="android:textSize">16sp</item>
+        <!-- Margin around button -->
+        <item name="android:layout_margin">8dp</item>
+    </style>
+
+    <!-- Style for category item container -->
+    <style name="CategoryItem">
+        <!-- Vertical alignment of elements inside -->
+        <item name="android:orientation">vertical</item>
+        <!-- Center contents -->
+        <item name="android:gravity">center</item>
+        <!-- Full width -->
+        <item name="android:layout_width">match_parent</item>
+        <!-- Height adjusts to content -->
+        <item name="android:layout_height">wrap_content</item>
+        <!-- Padding inside item -->
+        <item name="android:padding">8dp</item>
+    </style>
+
+</resources>

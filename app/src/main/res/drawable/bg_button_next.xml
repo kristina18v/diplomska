@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Сенка -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="#33000000" /> <!-- сенка со 20% opacity -->
+            <corners android:radius="25dp" />
+        </shape>
+    </item>
+
+    <!-- Главно копче со омбре светло сина кон млечно бела -->
+    <item android:top="4dp" android:left="4dp">
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="90"
+                android:startColor="#B3E5FC"
+            android:endColor="#E1F5FE"
+            android:type="linear"/>
+            <corners android:radius="25dp"/>
+        </shape>
+    </item>
+
+</layer-list>

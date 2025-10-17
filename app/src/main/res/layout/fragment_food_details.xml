@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/white"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal">
+
+        <!-- HEADER со градиент позадина -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="250dp"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:background="@drawable/bg_header_gradient">
+
+            <ImageView
+                android:id="@+id/ivClothesImage"
+                android:layout_width="150dp"
+                android:layout_height="150dp"
+                android:contentDescription="Clothes Donation"
+                android:scaleType="centerCrop"
+                android:src="@drawable/ic_clothes" />
+
+            <TextView
+                android:id="@+id/tvClothesTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Clothes Donation"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:textColor="@android:color/white"
+                android:layout_marginTop="12dp" />
+        </LinearLayout>
+
+        <!-- Опис -->
+        <TextView
+            android:id="@+id/tvClothesDescription"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Donate gently used clothes to help people in need. Every contribution makes a difference."
+            android:textSize="16sp"
+            android:textColor="@android:color/darker_gray"
+            android:layout_marginTop="16dp"
+            android:paddingHorizontal="8dp" />
+
+        <!-- Копче Donate -->
+        <Button
+            android:id="@+id/btnDonateClothes"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="20dp"
+            android:layout_marginTop="20dp"
+            android:backgroundTint="@color/blue_primary"
+            android:padding="12dp"
+            android:text="Donate Now"
+            android:textAllCaps="false"
+            android:textColor="@android:color/white" />
+
+    </LinearLayout>
+</ScrollView>

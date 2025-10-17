@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/loginFragment">
+
+    <!-- Login Fragment -->
+    <fragment
+        android:id="@+id/loginFragment"
+        android:name="com.example.donationapp.ui.login.LoginFragment"
+        android:label="Login">
+
+        <!-- Навигација кон Register Fragment -->
+        <action
+            android:id="@+id/action_loginFragment_to_registerFragment"
+            app:destination="@id/registerFragment" />
+
+        <!-- Навигација кон Home Fragment -->
+        <action
+            android:id="@+id/action_loginFragment_to_homeFragment"
+            app:destination="@id/homeFragment" />
+
+        <!-- Навигација кон Profile Fragment -->
+        <action
+            android:id="@+id/action_loginFragment_to_profileFragment"
+            app:destination="@id/profileFragment" />
+
+        <!-- Навигација кон Chat Fragment -->
+        <action
+            android:id="@+id/action_loginFragment_to_chatFragment"
+            app:destination="@id/chatFragment" />
+    </fragment>
+
+    <!-- Register Fragment -->
+    <fragment
+        android:id="@+id/registerFragment"
+        android:name="com.example.donationapp.ui.auth.RegisterFragment"
+        android:label="Register">
+        <action
+            android:id="@+id/action_registerFragment_to_loginFragment"
+            app:destination="@id/loginFragment" />
+    </fragment>
+
+    <!-- Home Fragment -->
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.example.donationapp.ui.home.HomeFragment"
+        android:label="Home">
+
+        <action
+            android:id="@+id/action_homeFragment_to_donationDetailsFragment"
+            app:destination="@id/donationDetailsFragment" />
+
+        <action
+            android:id="@+id/action_homeFragment_to_chatFragment"
+            app:destination="@id/chatFragment" />
+
+        <action
+            android:id="@+id/action_homeFragment_to_profileFragment"
+            app:destination="@id/profileFragment" />
+
+        <!-- Навигација кон Food Details -->
+        <action
+            android:id="@+id/action_homeFragment_to_foodDetailsFragment"
+            app:destination="@id/foodDetailsFragment" />
+
+        <!-- Навигација кон Clothes Details -->
+        <action
+            android:id="@+id/action_homeFragment_to_clothesDetailsFragment"
+            app:destination="@id/clothesDetailsFragment" />
+    </fragment>
+
+    <!-- Chat Fragment -->
+    <fragment
+        android:id="@+id/chatFragment"
+        android:name="com.example.donationapp.ui.chat.ChatFragment"
+        android:label="Chat" />
+
+    <!-- Users Fragment -->
+    <fragment
+        android:id="@+id/usersFragment"
+        android:name="com.example.donationapp.ui.users.UsersFragment"
+        android:label="Users">
+        <action
+            android:id="@+id/action_usersFragment_to_chatFragment"
+            app:destination="@id/chatFragment" />
+    </fragment>
+
+    <!-- Donation Details Fragment -->
+    <fragment
+        android:id="@+id/donationDetailsFragment"
+        android:name="com.example.donationapp.ui.donation.DonationDetailsFragment"
+        android:label="Donate" />
+
+    <!-- Profile Fragment -->
+    <fragment
+        android:id="@+id/profileFragment"
+        android:name="com.example.donationapp.ui.profile.ProfileFragment"
+        android:label="Profile" />
+
+    <!-- Money Donation Fragment -->
+    <fragment
+        android:id="@+id/moneyDonationFragment"
+        android:name="com.example.donationapp.ui.add.MoneyDonationFragment"
+        android:label="Donate Money" />
+
+    <!-- Food Details Fragment -->
+    <fragment
+        android:id="@+id/foodDetailsFragment"
+        android:name="com.example.donationapp.ui.food.FoodDetailsFragment"
+        android:label="Food Details" />
+
+    <!-- Clothes Details Fragment -->
+    <fragment
+        android:id="@+id/clothesDetailsFragment"
+        android:name="com.example.donationapp.ui.clothes.ClothesDetailsFragment"
+        android:label="Clothes Details" />
+
+    <!-- Actions од DonationDetailsFragment -->
+    <action
+        android:id="@+id/action_donationDetailsFragment_to_moneyDonationFragment"
+        app:destination="@id/moneyDonationFragment" />
+
+    <action
+        android:id="@+id/action_donationDetailsFragment_to_chatFragment"
+        app:destination="@id/chatFragment" />
+
+</navigation>
